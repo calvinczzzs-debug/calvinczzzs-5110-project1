@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Python env/cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Note: keep the database in version control
+# (final report/final_report.db is required)
